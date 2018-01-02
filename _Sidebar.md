@@ -5,7 +5,8 @@
 * [**Choosing a Storage type (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
 * [**Usage (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
 * [**Configuration (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/Config)
-* [**Command Usage (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
+* [**Command Usage**](https://github.com/NickImpact/GTS/wiki/Commands)
+* [**Change Log (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
 * [**FAQ (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
 
 ### Developers
