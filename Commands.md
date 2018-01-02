@@ -1,5 +1,3 @@
-The below commands dedicate 
-
 # Overview
 #### Arguments Key:
 * `<required>` - you *must* specify this argument when running the command
