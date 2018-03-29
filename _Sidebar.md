@@ -10,4 +10,4 @@
 * [**FAQ (Coming Soon)**](https://github.com/NickImpact/GTS/wiki/)
 
 ### Developers
-* [**Developer API **](https://github.com/NickImpact/GTS/wiki/developer_api)
+* [**Developer API**](https://github.com/NickImpact/GTS/wiki/developer_api)
