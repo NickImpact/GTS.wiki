@@ -1,9 +1,24 @@
-# GTS Wiki
+# The GTS API Service
 
-Welcome to the GTS wiki. Here you will find a complete set of documentation for the plugin, outlining how to install, setup, configure and effectively use GTS.
+The GTS API Service aids in the development of extensions planning to integrate into the GTS internals. With it, you may add your own types of listings and prices, as well as add tokens that can be parsed by Nucleus for commands and messages.
 
-### Preview
-GTS is a plugin inspired by the Global Trading Station service within the Pokemon games since Generation 4. With GTS 3.0, the range for its window has expanded. GTS now serves as a backend API, with an option for module based systems. Developers can hook into this and add their own entry types as well, permitting their usage within the GTS listing service. Along with such, developers may also create their own prices for items to use.
+Details on how to use each component will be listed below.
+
+### Hooking into the Service
+As of GTS 3.8.0, you may request the GTS Service from Sponge's ServiceManager, via the call like such:
+`gts = Sponge.getServiceManager().provideUnchecked(GtsService.class);`
+
+There is only one gripe with this, and that is that you are fetching the Service expecting it to be present, and in the event things go south, it wont be pleasant. You can either use the optional route, or, go about using the ChangeServiceProvider event directly from your main class. As an example, here's this:
+`
+@Listener
+public void registerServices(ChangeServiceProviderEvent e){
+    if(e.getService().equals(GtsService.class)) {
+        this.gts = (GtsService) e.getNewProviderRegistration().getProvider();
+    }
+}`
+
+Once connection with the Service is established, you may then go about doing what you need with GTS.
+
 
 ### Setup
 If you need any sort of help along the way, please refer to the **Setup** section on the right. Here, you will find pages detailing the start up process, as well as any future process, when installing and configuring the plugin.
