@@ -9,8 +9,8 @@ If you want to include spaces in arguments, you must escape the argument with qu
 *  [/gts](#gts)
 *  [/gts `sell` \<type\> [additional args]](#gts-sell)
 *  [/gts `sell` \<item\> \<slot\> \<amount\> \<price\>](#gts-sell-item)
-*  [/gts `sell` \<pokemon\> \<slot\> \<amount\> \<price\>](#gts-sell-pokemon)
-
+*  [/gts `sell` \<pokemon\> \<slot\> \<price\>](#gts-sell-pokemon)
+*  [/gts `auc` \<pokemon\> \<slot\> \<base price\> \<increment\>](#gts-auc-pokemon)
 *  [/gts `ignore`](#gts-ignore)
 
 ### Admin (/gts admin)
@@ -50,6 +50,15 @@ ___
 * `<slot>` - The position in your party to query for
 * `<price>` - The price you wish to put on the listing
 
+Allows a player to put a listing featuring an Pokemon from their inventory into the GTS.
+
+___
+#### `/gts auc pokemon`  
+**Permission**: gts.command.auction.pokemon  
+**Arguments**
+* `<slot>` - The position in your party to query for
+* `<base price>` - The price you wish to put on the listing
+* `<increment>` - The amount of money to be supplied by a bid
 Allows a player to put a listing featuring an Pokemon from their inventory into the GTS.
 
 ___
