@@ -16,6 +16,7 @@ If you want to include spaces in arguments, you must escape the argument with qu
 
 ### Admin (/gts admin)
 *  [/gts admin `clear`](#gts-admin-clear)
+*  [/gts admin `logs` \<player\> [from] [to] [index]](#gts-admin-logs)
 
 # Command Detail
 
@@ -78,5 +79,14 @@ ___
 #### `/gts admin clear`  
 **Permission**: gts.command.admin.clear  
 Clears all listings from existence, whilst also giving the player's their listings back. Any listing that does not support offline players, yet requires an offline player, will have their listing data stored within a deeper storage unit for their return. 
+ 
+___
+#### `/gts admin logs`  
+**Permission**: gts.command.admin.logs
+**Arguments**
+* `[from]` - A date specifying all logs issued after this specification
+* `[to]` - A date specifying all logs issued before this specification
+* `[index]` - The ID of a specific log to get information from within the collection
+Sends the source a pagination list of a player's logs with hoverable information.
  
 ___
