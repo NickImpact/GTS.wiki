@@ -55,7 +55,7 @@ Allows a player to put a listing featuring an Pokemon from their inventory into 
 
 ___
 #### `/gts auc item`  
-**Permission**: gts.command.auction.item
+**Permission**: gts.command.auction.item  
 **Arguments**
 * `<base price>` - The price you wish to put on the listing
 * `<increment>` - The amount of money to be supplied by a bid
@@ -82,7 +82,7 @@ Clears all listings from existence, whilst also giving the player's their listin
  
 ___
 #### `/gts admin logs`  
-**Permission**: gts.command.admin.logs
+**Permission**: gts.command.admin.logs  
 **Arguments**
 * `[from]` - A date specifying all logs issued after this specification
 * `[to]` - A date specifying all logs issued before this specification
