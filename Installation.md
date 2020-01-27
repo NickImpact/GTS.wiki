@@ -18,4 +18,16 @@ Failure to install one of these dependencies will produce undesired results, and
 
 ## Installation
 
-As for GTS, installing the GTS-Sponge jar provides you with vanilla support. 
+As for GTS, installing the GTS-Sponge / GTS-Spigot jar provides you with vanilla support. If you wish to use GTS at all, this is certainly one requirement you should not miss. Simply drag and drop the jar file into your mods/plugins folder respective to your configuration and server platform, and start/reboot your server with all dependencies present. If you wish to install an extension, navigate to the section below.
+
+## Extensions
+
+In this section, we'll detail the process of installing an extension for GTS. Extensions are plugins which provide some sort of API hook into the base GTS build described above, giving it further functionality. For most of you, think of Pixelmon. For others, think whatever your server needs require and what has been carefully developed for you to be custom sold on GTS.
+
+### Pixelmon
+
+The main extension provided by GTS. Like the main base to this plugin, these extensions are provided with a Sponge and Spigot version. However, Generations is currently limited to just Sponge. Like the main plugin, drag and drop the respective pixelmon extension based on your pixelmon version and server type. It is imperative that the versions for your extensions and GTS match, as changes may be involved that render your copy of the extension unusable.
+
+## Verification
+
+Once you believe you've successfully installed GTS to your liking, you can verify its functionality rather quickly. From startup, simply ensure the plugin denotes boot success. Then, from in game, attempt to navigate through the /gts sell menu. If you click an option and the UI quickly closes with an error in the console, you are likely lacking an economy service.
