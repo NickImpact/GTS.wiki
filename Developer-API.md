@@ -1,30 +1,25 @@
 # The GTS API Service
 
-The GTS API Service aids in the development of extensions planning to integrate into the GTS internals. With it, you may add your own types of listings and prices, as well as add tokens that can be parsed by Nucleus for commands and messages.
+The GTS API acts as a service, in that not only is it accessible via the API itself, but also from the respective platforms service registry. The API itself is rather simple to understand, but details regarding it will be presented below.
 
-Details on how to use each component will be listed below.
+## Hooking into the Service
+With GTS 6.0.0, the service is now available following initial plugin load. In Sponge, this would be the `GamePreInitializationEvent`. Likewise, on BungeeCord/Waterfall, this would be during `onLoad()`. 
 
-### Hooking into the Service
-As of GTS 3.8.0, you may request the GTS Service from Sponge's ServiceManager, via the call like such:
-
-```Java
-gts = Sponge.getServiceManager().provideUnchecked(GtsService.class);
-```
-
-There is only one gripe with this, and that is that you are fetching the Service expecting it to be present, and in the event things go south, it wont be pleasant. You can either use the optional route, or, go about using the ChangeServiceProvider event directly from your main class. As an example, here's this:
+There will always be at least one way of connecting with the API. First, and likely the chosen method for many, will simply be to request the service from the service itself. While the service is an interface, it has a static method responsible for maintaining the implementation of the API. With this in mind, this method of retrieving the API is as simple as this:
 
 ```Java
-@Listener
-public void registerServices(ChangeServiceProviderEvent e){
-    if(e.getService().equals(GtsService.class)) {
-        this.gts = (GtsService) e.getNewProviderRegistration().getProvider();
-    }
-}
+GTSService service = GTSService.getInstance();
 ```
 
-Once connection with the Service is established, you may then go about doing what you need with GTS.
+The second method of obtaining the API service will always be via the server platforms respective service registry. With Sponge, this is possible via their `ServiceManager`. An example of that looks like such:
 
-### Registering Your Own Entry/Price
+```Java
+GTSService service = Sponge.getServiceManager().provideUnchecked(GTSService.class);
+```
+
+Note: The above example assumes the API is registered. If you are ever unsure, use `provide` rather than `provideUnchecked`.
+
+## Registering Your Own Entry/Price
 With the Service now established, you can add your own types of entries and prices via this service. For this example, we will look into how to register your own Entry. Simply create a class which extends the abstract Entry class. To help aid the Entry parent class, pass the type of object your entry will be as a generic. With this settled, you will then be able to have your entry read its type properly. Within GTS 4.0, the command system of the API will be replaced by a UI service. Until then, all extending entries must declare a subcommand for the /gts sell command. This is not the preferred strategy to handle this, but due to time constraints, the UI concept was pushed back to 4.0. 
 
 Once your class is created, you may then register it with the GTS Service. Simply call the service (lets assume we called it gts), and run either the _**registerEntry**_ or _**registerEntries**_ methods. An example can be seen below:
