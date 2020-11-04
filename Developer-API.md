@@ -1,5 +1,3 @@
-# The GTS API Service
-
 The GTS API acts as a service, in that not only is it accessible via the API itself, but also from the respective platforms service registry. The API itself is rather simple to understand, but details regarding it will be presented below.
 
 ## Hooking into the Service
