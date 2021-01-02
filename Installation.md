@@ -1,33 +1,41 @@
-# Installation
-The following will provide some background on the GTS design, as well as communicate the proper method to installing GTS for your server.
-
-## Background
-
-As of 5.0.0, GTS has begun to focus vanilla compatibility before all other modded platforms. While compatibility with Pixelmon still exists, the functionality has been exported to its own plugin set. These extensions hook into the base GTS build, which features all other functionality, allowing for Pixelmon support to meet the Vanilla provided support. 
-
-The desire to support Vanilla over Pixelmon allows GTS to be used for a wider variety of concepts and designs, such as the RLCraft Modpack or just base Vanilla servers. The goal of GTS is to be a global trading station after all, so why limit it to just Pixelmon?
+# Installation of GTS
+The following set of instructions will detail how you as a user can install GTS for your server.
 
 ## Dependencies
-To install GTS, you must also install Impactor. Impactor serves as the universal API for my projects, and contains a lot of functionality GTS reuses alongside my other projects. Unless told otherwise, you should always install the latest version of the plugin, based on your server platform. For instance, if you are using Spigot, install the Impactor-Spigot based jar. If using Sponge, Impactor-Sponge.
+In order to run GTS, you will need the following set of dependencies, specific to your platform:
 
-Alongside Impactor, GTS will require Nucleus if you are using Sponge. Nucleus provides GTS with its placeholder parsing system, allowing message translations to be made incredibly easy to manage.
+### Sponge
+* Sponge API 7
+    * SpongeForge 7.3.0 Recommended or later if a new recommended build is available
+    * SpongeVanilla 7.3.0
+* Impactor 3.1.0-SNAPSHOT
+* Protocol Control 0.0.2 or later
+* A plugin that implements the Sponge API Economy Service
 
-Regardless of server platform, GTS will also require an economic manager plugin. So for Spigot, something that hooks into Vault, and for Sponge, anything that hooks into its EconomyService. 
+### Spigot (Support coming later)
+* Spigot API 1.12.2
+* Impactor 3.1.0-SNAPSHOT
+* ProtocolLib
+* Vault
 
-Failure to install one of these dependencies will produce undesired results, and in some cases (not installing Impactor), forced server shutdowns (Sponge).
+## Installing GTS
+With all dependencies in place, you can now install GTS itself. If updating from GTS 5.X.X, please reset your
+config files as the config format has been updated! Simply drag and drop the jar into your mods/plugins
+folder, then start your server. If converting from a legacy version of GTS, hopefully 5.X.X, ensure data
+translation succeeds.
 
-## Installation
+Note: For Pixelmon users, your data translation should pass conditionally, as you will initially fail to convert
+this data. This is safe and can be ignored until you install the extension granting support. See the following
+section on extensions to learn how to provide support with GTS.
 
-As for GTS, installing the GTS-Sponge / GTS-Spigot jar provides you with vanilla support. If you wish to use GTS at all, this is certainly one requirement you should not miss. Simply drag and drop the jar file into your mods/plugins folder respective to your configuration and server platform, and start/reboot your server with all dependencies present. If you wish to install an extension, navigate to the section below.
+Once complete, you're free to modify any pre-configured settings to your desires. Should you want to setup 
+cross-server communication, see [this page](https://github.com/NickImpact/GTS/wiki/Cross-Server-Communication)!
 
-## Extensions
+## Installing Extensions
+GTS allows for further customization of its base design, and as such, you can create and install extensions
+that modify the functional capabilities of the base plugin. To install an extension, navigate to your gts
+config folder, and find the `extensions` directory. Once found, drag and drop your extensions into this folder.
+If all conditions are met, your extension will be loaded next boot cycle for GTS!
 
-In this section, we'll detail the process of installing an extension for GTS. Extensions are plugins which provide some sort of API hook into the base GTS build described above, giving it further functionality. For most of you, think of Pixelmon. For others, think whatever your server needs require and what has been carefully developed for you to be custom sold on GTS.
-
-### Pixelmon
-
-The main extension provided by GTS. Like the main base to this plugin, these extensions are provided with a Sponge and Spigot version. However, Generations is currently limited to just Sponge. Like the main plugin, drag and drop the respective pixelmon extension based on your pixelmon version and server type. It is imperative that the versions for your extensions and GTS match, as changes may be involved that render your copy of the extension unusable.
-
-## Verification
-
-Once you believe you've successfully installed GTS to your liking, you can verify its functionality rather quickly. From startup, simply ensure the plugin denotes boot success. Then, from in game, attempt to navigate through the /gts sell menu. If you click an option and the UI quickly closes with an error in the console, you are likely lacking an economy service.
+## Questions or Concerns
+Should you have any questions or difficulties with installing GTS, please ask in our [Discord Server](https://discord.gg/F93ZyuB)
