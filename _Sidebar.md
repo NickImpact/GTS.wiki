@@ -1,4 +1,4 @@
-# GTS
+# Directory
 ### Setup
 * [**Installation**](https://github.com/NickImpact/GTS/wiki/Installation)
 * [**Configuration**](https://github.com/NickImpact/GTS/wiki/Config)
