@@ -1,4 +1,3 @@
-![](https://2static2.fjcdn.com/thumbnails/comments/I+like+her+designs+bibarel+and+bidoof+need+some+love+_24758b88312868ac5ac4a04c24e49c99.png)
 # GTS
 ### Setup
 * [**Installation**](https://github.com/NickImpact/GTS/wiki/Installation)
