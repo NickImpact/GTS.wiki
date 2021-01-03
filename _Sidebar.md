@@ -2,10 +2,8 @@
 # GTS
 ### Setup
 * [**Installation**](https://github.com/NickImpact/GTS/wiki/Installation)
-* [**Usage**](https://github.com/NickImpact/GTS/wiki/)
 * [**Configuration**](https://github.com/NickImpact/GTS/wiki/Config)
 * [**Command Usage**](https://github.com/NickImpact/GTS/wiki/Commands)
-* [**Change Log**](https://github.com/NickImpact/GTS/wiki/)
 
 ### Developers
 * [**Developer API**](https://github.com/NickImpact/GTS/wiki/Developer-API)
