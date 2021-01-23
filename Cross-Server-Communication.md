@@ -32,7 +32,7 @@ As for installing GTS on a single server instance, you can refer to the general 
 
 [**`storage-method`**](https://github.com/NickImpact/GTS/wiki/)
 
-Mentioned during the [Prerequisites](https://github.com/NickImpact/GTS/wiki/_new#prerequisites), you are limited to a set of storage methods if you wish for data to sync between instances. 
+Mentioned during the [Prerequisites](https://github.com/NickImpact/GTS/wiki/Cross-Server-Communication#prerequisites), you are limited to a set of storage methods if you wish for data to sync between instances. 
 
 Ensure you set your `storage-method` to one of those options, as well as that you are using the same connection settings for all instances.
 
