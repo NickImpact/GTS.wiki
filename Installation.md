@@ -8,13 +8,13 @@ In order to run GTS, you will need the following set of dependencies, specific t
 * Sponge API 7
     * SpongeForge 7.3.0 Recommended or later if a new recommended build is available
     * SpongeVanilla 7.3.0
-* Impactor 3.1.0-SNAPSHOT
+* Impactor 3.1.2
 * Protocol Control 0.0.2 or later
 * A plugin that implements the Sponge API Economy Service
 
 ### Spigot (Support coming later)
 * Spigot API 1.12.2
-* Impactor 3.1.0-SNAPSHOT
+* Impactor 3.1.2
 * ProtocolLib
 * Vault
 
