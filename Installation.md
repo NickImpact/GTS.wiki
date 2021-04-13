@@ -12,12 +12,6 @@ In order to run GTS, you will need the following set of dependencies, specific t
 * Protocol Control 0.0.2 or later
 * A plugin that implements the Sponge API Economy Service
 
-### Spigot (Support coming later)
-* Spigot API 1.12.2
-* Impactor 3.1.2
-* ProtocolLib
-* Vault
-
 ## Installing GTS
 With all dependencies in place, you can now install GTS itself. If updating from GTS 5.X.X, please reset your
 config files as the config format has been updated! Simply drag and drop the jar into your mods/plugins
